@@ -361,6 +361,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 | [0013-roman-to-integer](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
@@ -500,6 +501,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0258-add-digits) |
 | [0657-robot-return-to-origin](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0657-robot-return-to-origin) |
 ## Data Stream
 |  |
@@ -529,6 +531,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
 |  |
