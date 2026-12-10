@@ -164,6 +164,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 | [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0215-kth-largest-element-in-an-array) |
+| [0268-missing-number](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0303-range-sum-query-immutable) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -195,6 +196,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 | [0160-intersection-of-two-linked-lists](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0496-next-greater-element-i) |
@@ -350,6 +352,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 | [0148-sort-list](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0268-missing-number) |
 ## Merge Sort
 |  |
 | ------- |
@@ -366,6 +369,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 | [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
@@ -416,6 +420,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0268-missing-number) |
 ## Design
 |  |
 | ------- |
@@ -460,6 +465,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 | [0098-validate-binary-search-tree](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0098-validate-binary-search-tree) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0268-missing-number) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1004-max-consecutive-ones-iii](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1004-max-consecutive-ones-iii) |
 ## Backtracking
