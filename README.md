@@ -160,6 +160,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 | [0055-jump-game](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0283-move-zeroes) |
@@ -356,6 +357,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 | [0009-palindrome-number](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0013-roman-to-integer) |
+| [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0231-power-of-two) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1248-count-number-of-nice-subarrays) |
@@ -523,6 +525,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Euclidean Algorithm
 |  |
@@ -534,4 +537,20 @@ This repository is open-source and available under the [MIT License](LICENSE).
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
