@@ -14,19 +14,18 @@
  * }
  */
 class Solution {
-    public boolean issum(TreeNode root, int sum, int targetSum){
+    public boolean isSum(TreeNode root, int sum , int targetSum){
         if(root == null)return false;
         sum +=root.val;
-        if(root.left ==null && root.right == null){
-            return sum == targetSum;
+        if(root.left == null && root.right == null){
+            return sum ==targetSum;
         }
-       return  issum(root.left,sum,targetSum) ||
-        issum(root.right,sum,targetSum);
+        return isSum(root.left , sum , targetSum) ||
+        isSum(root.right,sum , targetSum);
     }
     public boolean hasPathSum(TreeNode root, int targetSum) {
-        return issum(root,0,targetSum);
-        
-    
+        if(root == null) return false;
+        return isSum(root , 0,targetSum);
         
     }
 }
