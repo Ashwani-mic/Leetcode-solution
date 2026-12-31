@@ -330,6 +330,7 @@ This repository is open-source and available under the [MIT License](LICENSE).
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/0176-second-highest-salary) |
+| [1757-recyclable-and-low-fat-products](https://github.com/Ashwani-mic/Leetcode-solution/tree/master/1757-recyclable-and-low-fat-products) |
 ## Linked List
 |  |
 | ------- |
